@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "fpsboost",
+  "version": "1.0.0",
+  "name": "FPS Boost",
+  "description": "One-command FPS optimization: applies a performance-friendly graphics profile to squeeze out every frame.",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.example.fpsboost.FpsBoostMod"
+    ],
+    "client": [
+      "com.example.fpsboost.FpsBoostMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
